@@ -1,0 +1,1029 @@
+fileFormatVersion: 2
+guid: d38347a1d80d6c84393199e4af6fe93a
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable:
+  - first:
+      1: 100000
+    second: Bodyl_mesh
+  - first:
+      1: 100002
+    second: CATRigHub001
+  - first:
+      1: 100004
+    second: CATRigHub001Bone001
+  - first:
+      1: 100006
+    second: CATRigHub002
+  - first:
+      1: 100008
+    second: CATRigHub003
+  - first:
+      1: 100010
+    second: CATRigLArm1
+  - first:
+      1: 100012
+    second: CATRigLArm21
+  - first:
+      1: 100014
+    second: CATRigLArm22
+  - first:
+      1: 100016
+    second: CATRigLArmCollarbone
+  - first:
+      1: 100018
+    second: CATRigLArmDigit11
+  - first:
+      1: 100020
+    second: CATRigLArmDigit12
+  - first:
+      1: 100022
+    second: CATRigLArmDigit13
+  - first:
+      1: 100024
+    second: CATRigLArmDigit21
+  - first:
+      1: 100026
+    second: CATRigLArmDigit22
+  - first:
+      1: 100028
+    second: CATRigLArmDigit23
+  - first:
+      1: 100030
+    second: CATRigLArmDigit31
+  - first:
+      1: 100032
+    second: CATRigLArmDigit32
+  - first:
+      1: 100034
+    second: CATRigLArmDigit33
+  - first:
+      1: 100036
+    second: CATRigLArmDigit41
+  - first:
+      1: 100038
+    second: CATRigLArmDigit42
+  - first:
+      1: 100040
+    second: CATRigLArmDigit43
+  - first:
+      1: 100042
+    second: CATRigLArmDigit51
+  - first:
+      1: 100044
+    second: CATRigLArmDigit52
+  - first:
+      1: 100046
+    second: CATRigLArmDigit53
+  - first:
+      1: 100048
+    second: CATRigLArmIKTarget
+  - first:
+      1: 100050
+    second: CATRigLArmPalm
+  - first:
+      1: 100052
+    second: CATRigLLeg1
+  - first:
+      1: 100054
+    second: CATRigLLeg2
+  - first:
+      1: 100056
+    second: CATRigLLegAnkle
+  - first:
+      1: 100058
+    second: CATRigLLegDigit11
+  - first:
+      1: 100060
+    second: CATRigLLegPlatform
+  - first:
+      1: 100062
+    second: CATRigRArm1
+  - first:
+      1: 100064
+    second: CATRigRArm21
+  - first:
+      1: 100066
+    second: CATRigRArm22
+  - first:
+      1: 100068
+    second: CATRigRArmCollarbone
+  - first:
+      1: 100070
+    second: CATRigRArmDigit11
+  - first:
+      1: 100072
+    second: CATRigRArmDigit12
+  - first:
+      1: 100074
+    second: CATRigRArmDigit13
+  - first:
+      1: 100076
+    second: CATRigRArmDigit21
+  - first:
+      1: 100078
+    second: CATRigRArmDigit22
+  - first:
+      1: 100080
+    second: CATRigRArmDigit23
+  - first:
+      1: 100082
+    second: CATRigRArmDigit31
+  - first:
+      1: 100084
+    second: CATRigRArmDigit32
+  - first:
+      1: 100086
+    second: CATRigRArmDigit33
+  - first:
+      1: 100088
+    second: CATRigRArmDigit41
+  - first:
+      1: 100090
+    second: CATRigRArmDigit42
+  - first:
+      1: 100092
+    second: CATRigRArmDigit43
+  - first:
+      1: 100094
+    second: CATRigRArmDigit51
+  - first:
+      1: 100096
+    second: CATRigRArmDigit52
+  - first:
+      1: 100098
+    second: CATRigRArmDigit53
+  - first:
+      1: 100100
+    second: CATRigRArmIKTarget
+  - first:
+      1: 100102
+    second: CATRigRArmPalm
+  - first:
+      1: 100104
+    second: CATRigRLeg1
+  - first:
+      1: 100106
+    second: CATRigRLeg2
+  - first:
+      1: 100108
+    second: CATRigRLegAnkle
+  - first:
+      1: 100110
+    second: CATRigRLegDigit11
+  - first:
+      1: 100112
+    second: CATRigRLegPlatform
+  - first:
+      1: 100114
+    second: CATRigSpine
+  - first:
+      1: 100116
+    second: CATRigSpine1
+  - first:
+      1: 100118
+    second: CATRigSpine2
+  - first:
+      1: 100120
+    second: Character001
+  - first:
+      1: 100122
+    second: Equipment_mesh
+  - first:
+      1: 100124
+    second: Object001
+  - first:
+      1: 100126
+    second: Object002
+  - first:
+      1: 100128
+    second: Object003
+  - first:
+      1: 100130
+    second: Object004
+  - first:
+      1: 100132
+    second: Object005
+  - first:
+      1: 100134
+    second: Object006
+  - first:
+      1: 100136
+    second: Pistol_mesh
+  - first:
+      1: 100138
+    second: //RootNode
+  - first:
+      1: 100140
+    second: Tommy_gun_mesh
+  - first:
+      4: 400000
+    second: Bodyl_mesh
+  - first:
+      4: 400002
+    second: CATRigHub001
+  - first:
+      4: 400004
+    second: CATRigHub001Bone001
+  - first:
+      4: 400006
+    second: CATRigHub002
+  - first:
+      4: 400008
+    second: CATRigHub003
+  - first:
+      4: 400010
+    second: CATRigLArm1
+  - first:
+      4: 400012
+    second: CATRigLArm21
+  - first:
+      4: 400014
+    second: CATRigLArm22
+  - first:
+      4: 400016
+    second: CATRigLArmCollarbone
+  - first:
+      4: 400018
+    second: CATRigLArmDigit11
+  - first:
+      4: 400020
+    second: CATRigLArmDigit12
+  - first:
+      4: 400022
+    second: CATRigLArmDigit13
+  - first:
+      4: 400024
+    second: CATRigLArmDigit21
+  - first:
+      4: 400026
+    second: CATRigLArmDigit22
+  - first:
+      4: 400028
+    second: CATRigLArmDigit23
+  - first:
+      4: 400030
+    second: CATRigLArmDigit31
+  - first:
+      4: 400032
+    second: CATRigLArmDigit32
+  - first:
+      4: 400034
+    second: CATRigLArmDigit33
+  - first:
+      4: 400036
+    second: CATRigLArmDigit41
+  - first:
+      4: 400038
+    second: CATRigLArmDigit42
+  - first:
+      4: 400040
+    second: CATRigLArmDigit43
+  - first:
+      4: 400042
+    second: CATRigLArmDigit51
+  - first:
+      4: 400044
+    second: CATRigLArmDigit52
+  - first:
+      4: 400046
+    second: CATRigLArmDigit53
+  - first:
+      4: 400048
+    second: CATRigLArmIKTarget
+  - first:
+      4: 400050
+    second: CATRigLArmPalm
+  - first:
+      4: 400052
+    second: CATRigLLeg1
+  - first:
+      4: 400054
+    second: CATRigLLeg2
+  - first:
+      4: 400056
+    second: CATRigLLegAnkle
+  - first:
+      4: 400058
+    second: CATRigLLegDigit11
+  - first:
+      4: 400060
+    second: CATRigLLegPlatform
+  - first:
+      4: 400062
+    second: CATRigRArm1
+  - first:
+      4: 400064
+    second: CATRigRArm21
+  - first:
+      4: 400066
+    second: CATRigRArm22
+  - first:
+      4: 400068
+    second: CATRigRArmCollarbone
+  - first:
+      4: 400070
+    second: CATRigRArmDigit11
+  - first:
+      4: 400072
+    second: CATRigRArmDigit12
+  - first:
+      4: 400074
+    second: CATRigRArmDigit13
+  - first:
+      4: 400076
+    second: CATRigRArmDigit21
+  - first:
+      4: 400078
+    second: CATRigRArmDigit22
+  - first:
+      4: 400080
+    second: CATRigRArmDigit23
+  - first:
+      4: 400082
+    second: CATRigRArmDigit31
+  - first:
+      4: 400084
+    second: CATRigRArmDigit32
+  - first:
+      4: 400086
+    second: CATRigRArmDigit33
+  - first:
+      4: 400088
+    second: CATRigRArmDigit41
+  - first:
+      4: 400090
+    second: CATRigRArmDigit42
+  - first:
+      4: 400092
+    second: CATRigRArmDigit43
+  - first:
+      4: 400094
+    second: CATRigRArmDigit51
+  - first:
+      4: 400096
+    second: CATRigRArmDigit52
+  - first:
+      4: 400098
+    second: CATRigRArmDigit53
+  - first:
+      4: 400100
+    second: CATRigRArmIKTarget
+  - first:
+      4: 400102
+    second: CATRigRArmPalm
+  - first:
+      4: 400104
+    second: CATRigRLeg1
+  - first:
+      4: 400106
+    second: CATRigRLeg2
+  - first:
+      4: 400108
+    second: CATRigRLegAnkle
+  - first:
+      4: 400110
+    second: CATRigRLegDigit11
+  - first:
+      4: 400112
+    second: CATRigRLegPlatform
+  - first:
+      4: 400114
+    second: CATRigSpine
+  - first:
+      4: 400116
+    second: CATRigSpine1
+  - first:
+      4: 400118
+    second: CATRigSpine2
+  - first:
+      4: 400120
+    second: Character001
+  - first:
+      4: 400122
+    second: Equipment_mesh
+  - first:
+      4: 400124
+    second: Object001
+  - first:
+      4: 400126
+    second: Object002
+  - first:
+      4: 400128
+    second: Object003
+  - first:
+      4: 400130
+    second: Object004
+  - first:
+      4: 400132
+    second: Object005
+  - first:
+      4: 400134
+    second: Object006
+  - first:
+      4: 400136
+    second: Pistol_mesh
+  - first:
+      4: 400138
+    second: //RootNode
+  - first:
+      4: 400140
+    second: Tommy_gun_mesh
+  - first:
+      21: 2100000
+    second: Tommy_gun
+  - first:
+      21: 2100002
+    second: Body
+  - first:
+      21: 2100004
+    second: No Name
+  - first:
+      21: 2100006
+    second: Equipment
+  - first:
+      21: 2100008
+    second: Pistol
+  - first:
+      23: 2300000
+    second: Character001
+  - first:
+      23: 2300002
+    second: Object001
+  - first:
+      23: 2300004
+    second: Object002
+  - first:
+      23: 2300006
+    second: Object003
+  - first:
+      23: 2300008
+    second: Object004
+  - first:
+      23: 2300010
+    second: Object005
+  - first:
+      23: 2300012
+    second: Object006
+  - first:
+      23: 2300014
+    second: Pistol_mesh
+  - first:
+      23: 2300016
+    second: Tommy_gun_mesh
+  - first:
+      33: 3300000
+    second: Character001
+  - first:
+      33: 3300002
+    second: Object001
+  - first:
+      33: 3300004
+    second: Object002
+  - first:
+      33: 3300006
+    second: Object003
+  - first:
+      33: 3300008
+    second: Object004
+  - first:
+      33: 3300010
+    second: Object005
+  - first:
+      33: 3300012
+    second: Object006
+  - first:
+      33: 3300014
+    second: Pistol_mesh
+  - first:
+      33: 3300016
+    second: Tommy_gun_mesh
+  - first:
+      43: 4300000
+    second: Tommy_gun_mesh
+  - first:
+      43: 4300002
+    second: Bodyl_mesh
+  - first:
+      43: 4300004
+    second: Character001
+  - first:
+      43: 4300006
+    second: Object005
+  - first:
+      43: 4300008
+    second: Pistol_mesh
+  - first:
+      43: 4300010
+    second: Object006
+  - first:
+      43: 4300012
+    second: Object001
+  - first:
+      43: 4300014
+    second: Object003
+  - first:
+      43: 4300016
+    second: Object004
+  - first:
+      43: 4300018
+    second: Object002
+  - first:
+      74: 7400000
+    second: (aiming)Walk
+  - first:
+      95: 9500000
+    second: //RootNode
+  - first:
+      137: 13700000
+    second: Bodyl_mesh
+  externalObjects: {}
+  materials:
+    materialImportMode: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    rigImportErrors: "Invalid Avatar Rig Configuration. Missing or invalid transform:\n\tRequired
+      human bone 'Head' not found\n"
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: (aiming)Walk
+      takeName: Take 001
+      internalID: 7400000
+      firstFrame: 1
+      lastFrame: 37
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 1
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 0
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 0
+    fileIdsGeneration: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 0
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 1
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton:
+    - name: Solder@(aiming)Walk(Clone)
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Tommy_gun_mesh
+      parentName: Solder@(aiming)Walk(Clone)
+      position: {x: 0.2067539, y: 1.4835119, z: 0.39907026}
+      rotation: {x: 0.50745124, y: 0.5100008, z: 0.49093965, w: -0.4912949}
+      scale: {x: 0.0022912591, y: 0.0022912591, z: 0.0022912591}
+    - name: Equipment_mesh
+      parentName: Solder@(aiming)Walk(Clone)
+      position: {x: -0, y: 1.3137133, z: 0.088296}
+      rotation: {x: 0.6523771, y: -0.29660827, z: 0.27277052, w: 0.64189094}
+      scale: {x: -0.022974303, y: -0.022974307, z: -0.022974307}
+    - name: Bodyl_mesh
+      parentName: Solder@(aiming)Walk(Clone)
+      position: {x: -0.00000003012626, y: 0.9827101, z: -0.02284784}
+      rotation: {x: -0.70090926, y: 0, z: -0, w: 0.71325046}
+      scale: {x: 0.022974305, y: 0.022974305, z: 0.022974305}
+    - name: Character001
+      parentName: Solder@(aiming)Walk(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.50000006, y: -0.50000006, z: -0.49999994, w: 0.49999994}
+      scale: {x: 0.01, y: 0.01, z: 0.01}
+    - name: CATRigLLegPlatform
+      parentName: Solder@(aiming)Walk(Clone)
+      position: {x: -0.09999999, y: 0.059844773, z: 0.48261714}
+      rotation: {x: 0.3799283, y: -0.5963677, z: -0.3799283, w: 0.5963677}
+      scale: {x: 0.01, y: 0.01, z: 0.01}
+    - name: CATRigRLegPlatform
+      parentName: Solder@(aiming)Walk(Clone)
+      position: {x: 0.17999999, y: -0.0000000052928635, z: -0.4767635}
+      rotation: {x: 0.19490504, y: -0.19490504, z: -0.6797147, w: 0.6797147}
+      scale: {x: 0.01, y: 0.009999999, z: 0.009999999}
+    - name: CATRigRArmIKTarget
+      parentName: Solder@(aiming)Walk(Clone)
+      position: {x: 0.25332928, y: 1.430504, z: 0.3498719}
+      rotation: {x: 0.5088112, y: 0.52993274, z: 0.51659274, w: -0.43978912}
+      scale: {x: 0.01000013, y: 0.009999788, z: 0.010000068}
+    - name: CATRigLArmIKTarget
+      parentName: Solder@(aiming)Walk(Clone)
+      position: {x: 0.1746965, y: 1.3943971, z: 0.7199835}
+      rotation: {x: 0.5872258, y: -0.342564, z: 0.2705773, w: 0.68161845}
+      scale: {x: 0.009999967, y: 0.009999958, z: 0.010000075}
+    - name: CATRigHub001
+      parentName: Solder@(aiming)Walk(Clone)
+      position: {x: -0.000000007450581, y: 1.0412428, z: -0.072357655}
+      rotation: {x: 0.5043443, y: -0.49561775, z: -0.5043442, w: 0.49561766}
+      scale: {x: 0.01, y: 0.010000001, z: 0.01}
+    - name: CATRigHub001Bone001
+      parentName: CATRigHub001
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.39874914, y: -0, z: -0, w: 0.9170601}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: CATRigSpine1
+      parentName: CATRigHub001Bone001
+      position: {x: -11.72657, y: -2.0244126, z: 0.00000047683716}
+      rotation: {x: -0.39874914, y: -0.0000000059418253, z: -0.00000001366526, w: 0.9170601}
+      scale: {x: 1.0000001, y: 1.0000002, z: 1.0000001}
+    - name: CATRigSpine2
+      parentName: CATRigSpine1
+      position: {x: -13.950043, y: -0.0000019073486, z: -0.0000019073486}
+      rotation: {x: -0, y: -0, z: -0.000000014901161, w: 1}
+      scale: {x: 1.0000002, y: 1.0000001, z: 1.0000002}
+    - name: CATRigHub002
+      parentName: CATRigSpine2
+      position: {x: -8.482201, y: 0.0000038146973, z: 0.00000047683716}
+      rotation: {x: -0, y: -0, z: -0.000000014901161, w: 1}
+      scale: {x: 0.9999999, y: 0.9999999, z: 0.9999996}
+    - name: Object001
+      parentName: CATRigHub002
+      position: {x: 4.2664185, y: 14.102764, z: 0}
+      rotation: {x: 0.28993237, y: 0.63521516, z: 0.27944613, w: 0.65905297}
+      scale: {x: -2.2974298, y: -2.2974312, z: -2.2974305}
+    - name: CATRigSpine
+      parentName: CATRigHub002
+      position: {x: -33.76615, y: 0.0000076293945, z: 0}
+      rotation: {x: 0.000000029802322, y: 0.000000059604645, z: -0.24192186, w: 0.9702958}
+      scale: {x: 1.0000004, y: 1.0000007, z: 1.0000002}
+    - name: CATRigHub003
+      parentName: CATRigSpine
+      position: {x: -8.958405, y: 0, z: 0}
+      rotation: {x: 0.000000014901159, y: -0.000000014901159, z: 0.000000029802319,
+        w: 1}
+      scale: {x: 1.0000002, y: 0.99999994, z: 1.0000004}
+    - name: CATRigLArmCollarbone
+      parentName: CATRigHub002
+      position: {x: -23.217995, y: 16.862679, z: 5.329344}
+      rotation: {x: 0.09588328, y: 0.69281256, z: 0.11992192, w: 0.70458215}
+      scale: {x: 0.9999999, y: 1.0000002, z: 1.0000005}
+    - name: CATRigLArm1
+      parentName: CATRigLArmCollarbone
+      position: {x: -25.58791, y: 0.0000019073486, z: 0}
+      rotation: {x: 0.1030544, y: 0.006254761, z: -0.08360117, w: 0.99113655}
+      scale: {x: 0.99999875, y: 1.0000006, z: 1.0000013}
+    - name: CATRigLArm21
+      parentName: CATRigLArm1
+      position: {x: -23.890203, y: -0.0000076293945, z: -0.000015258789}
+      rotation: {x: 0.0010159164, y: -0.008556276, z: -0.18890525, w: 0.98195755}
+      scale: {x: 0.9999991, y: 1.000001, z: 1.0000018}
+    - name: CATRigLArm22
+      parentName: CATRigLArm21
+      position: {x: -19.620197, y: 0.0000076293945, z: 0}
+      rotation: {x: 0.0074996683, y: -0.005970842, z: 0.08443456, w: 0.99638295}
+      scale: {x: 1.0000004, y: 1.0000001, z: 0.9999999}
+    - name: CATRigLArmPalm
+      parentName: CATRigLArm22
+      position: {x: -19.620193, y: 0, z: 0}
+      rotation: {x: -0.7010684, y: 0.023697905, z: 0.120961145, w: 0.7023602}
+      scale: {x: 0.99999934, y: 0.9999955, z: 1.0000057}
+    - name: CATRigLArmDigit11
+      parentName: CATRigLArmPalm
+      position: {x: -1.3188858, y: -0.8376808, z: 3.45607}
+      rotation: {x: 0.5025099, y: 0.31696314, z: -0.22679476, w: 0.7717398}
+      scale: {x: 0.9999955, y: 0.9999972, z: 1.0000085}
+    - name: CATRigLArmDigit12
+      parentName: CATRigLArmDigit11
+      position: {x: -5.4444046, y: 0, z: 0}
+      rotation: {x: 0.000001668929, y: 0.00000040233112, z: 0.03866034, w: 0.99925244}
+      scale: {x: 0.99999976, y: 1.0000052, z: 0.9999957}
+    - name: CATRigLArmDigit13
+      parentName: CATRigLArmDigit12
+      position: {x: -5.4699364, y: -0.000015258789, z: 0.0000076293945}
+      rotation: {x: 0.000002250075, y: 0.0000010132788, z: 0.064067595, w: 0.99794555}
+      scale: {x: 1.0000046, y: 0.9999985, z: 0.9999953}
+    - name: CATRigLArmDigit31
+      parentName: CATRigLArmPalm
+      position: {x: -10.990463, y: 0.3263588, z: 0.77227783}
+      rotation: {x: -0.003095387, y: 0.019516625, z: 0.0621935, w: 0.9978685}
+      scale: {x: 1.0000026, y: 0.99999654, z: 1.0000015}
+    - name: CATRigLArmDigit32
+      parentName: CATRigLArmDigit31
+      position: {x: -5.5286217, y: 0.0000076293945, z: 0}
+      rotation: {x: 0.000002393032, y: -0.0000005867329, z: 0.040715814, w: 0.99917084}
+      scale: {x: 1.0000027, y: 0.9999958, z: 1.0000012}
+    - name: CATRigLArmDigit33
+      parentName: CATRigLArmDigit32
+      position: {x: -3.5119057, y: 0, z: 0.000015258789}
+      rotation: {x: 0.000009744978, y: 0.0000010415214, z: 0.04389866, w: 0.999036}
+      scale: {x: 1.000005, y: 0.999994, z: 1.0000008}
+    - name: CATRigLArmDigit21
+      parentName: CATRigLArmPalm
+      position: {x: -11.360603, y: -0.23324585, z: 4.0081787}
+      rotation: {x: 0.0021365276, y: 0.032741103, z: 0.06738612, w: 0.9971874}
+      scale: {x: 0.99999964, y: 0.99999607, z: 1.0000057}
+    - name: CATRigLArmDigit22
+      parentName: CATRigLArmDigit21
+      position: {x: -5.1609077, y: -0.0000076293945, z: 0}
+      rotation: {x: 0.000019287214, y: -0.00010477, z: 0.04107852, w: 0.999156}
+      scale: {x: 0.9999995, y: 0.9999964, z: 1.000005}
+    - name: CATRigLArmDigit23
+      parentName: CATRigLArmDigit22
+      position: {x: -2.833252, y: 0, z: 0}
+      rotation: {x: 0.000031757063, y: 0.00012169835, z: 0.15869555, w: 0.9873276}
+      scale: {x: 1.0000011, y: 0.9999948, z: 1.0000049}
+    - name: CATRigLArmDigit41
+      parentName: CATRigLArmPalm
+      position: {x: -10.7178955, y: 0.4845581, z: -1.862793}
+      rotation: {x: -0.014339947, y: 0.01241027, z: 0.056856338, w: 0.9982023}
+      scale: {x: 1.0000026, y: 0.9999978, z: 1.0000012}
+    - name: CATRigLArmDigit42
+      parentName: CATRigLArmDigit41
+      position: {x: -5.800041, y: 0, z: 0}
+      rotation: {x: -0.00003908106, y: -0.000001518986, z: 0.03937619, w: 0.99922454}
+      scale: {x: 1.0000042, y: 0.99999505, z: 1.0000008}
+    - name: CATRigLArmDigit43
+      parentName: CATRigLArmDigit42
+      position: {x: -2.8443375, y: 0, z: 0}
+      rotation: {x: 0.000033113483, y: -0.0000021887342, z: 0.043065555, w: 0.99907225}
+      scale: {x: 1.0000055, y: 0.9999948, z: 1.0000014}
+    - name: CATRigLArmDigit51
+      parentName: CATRigLArmPalm
+      position: {x: -10.553677, y: -0.4205551, z: -4.035263}
+      rotation: {x: -0.009437882, y: 0.0019786179, z: 0.050724063, w: 0.9986662}
+      scale: {x: 1.0000021, y: 0.9999977, z: 1.0000013}
+    - name: CATRigLArmDigit52
+      parentName: CATRigLArmDigit51
+      position: {x: -5.1906195, y: 0, z: -0.000015258789}
+      rotation: {x: 0.012284046, y: 0.00584779, z: 0.037379637, w: 0.9992085}
+      scale: {x: 1.0000032, y: 0.9999961, z: 1.0000012}
+    - name: CATRigLArmDigit53
+      parentName: CATRigLArmDigit52
+      position: {x: -1.8422089, y: 0, z: -0.000015258789}
+      rotation: {x: 0.000040787258, y: -0.0000059418358, z: 0.12193551, w: 0.9925381}
+      scale: {x: 1.0000051, y: 0.9999939, z: 1.0000006}
+    - name: CATRigRArmCollarbone
+      parentName: CATRigHub002
+      position: {x: -23.217995, y: 16.86267, z: -5.329344}
+      rotation: {x: 0.09588342, y: 0.69281256, z: -0.11992182, w: -0.70458204}
+      scale: {x: 1.0000004, y: 0.99999994, z: 1.0000001}
+    - name: CATRigRArm1
+      parentName: CATRigRArmCollarbone
+      position: {x: -25.58791, y: -0.0000038146973, z: 0.000015258789}
+      rotation: {x: -0.10305536, y: -0.0062500834, z: -0.08360213, w: 0.9911364}
+      scale: {x: 1.0000017, y: 1.0000004, z: 0.9999987}
+    - name: CATRigRArm21
+      parentName: CATRigRArm1
+      position: {x: -23.89019, y: 0, z: 0.000015258789}
+      rotation: {x: -0.0010199993, y: 0.00854653, z: -0.1889039, w: 0.98195785}
+      scale: {x: 0.99999326, y: 1.0000002, z: 1.0000068}
+    - name: CATRigRArm22
+      parentName: CATRigRArm21
+      position: {x: -19.620201, y: 0, z: 0.000015258789}
+      rotation: {x: -0.0074996552, y: 0.0059744217, z: 0.084433086, w: 0.9963831}
+      scale: {x: 0.9999999, y: 1.0000011, z: 0.99999887}
+    - name: CATRigRArmPalm
+      parentName: CATRigRArm22
+      position: {x: -19.620201, y: 0, z: 0.0000076293945}
+      rotation: {x: 0.7010679, y: -0.023698138, z: 0.1209602, w: 0.7023609}
+      scale: {x: 1.0000182, y: 0.9999778, z: 1.0000042}
+    - name: CATRigRArmDigit11
+      parentName: CATRigRArmPalm
+      position: {x: -1.3189125, y: -0.837677, z: -3.456009}
+      rotation: {x: -0.5025132, y: -0.31696048, z: -0.22679445, w: 0.7717389}
+      scale: {x: 1.0000249, y: 0.99997437, z: 0.9999989}
+    - name: CATRigRArmDigit12
+      parentName: CATRigRArmDigit11
+      position: {x: -5.4444046, y: 0.0000076293945, z: 0.0000019073486}
+      rotation: {x: 0.0000025629981, y: -0.0000007897611, z: 0.038669907, w: 0.999252}
+      scale: {x: 1.0000199, y: 1.0000012, z: 0.99997944}
+    - name: CATRigRArmDigit13
+      parentName: CATRigRArmDigit12
+      position: {x: -5.46994, y: 0.000015258789, z: 0}
+      rotation: {x: 0.000002995133, y: 0.0000011622905, z: 0.06406637, w: 0.99794567}
+      scale: {x: 0.99999833, y: 1.0000225, z: 0.99997896}
+    - name: CATRigRArmDigit21
+      parentName: CATRigRArmPalm
+      position: {x: -11.360809, y: -0.23321724, z: -4.008087}
+      rotation: {x: -0.0021388524, y: -0.032740805, z: 0.06738997, w: 0.9971871}
+      scale: {x: 1.0000194, y: 0.9999786, z: 1.0000013}
+    - name: CATRigRArmDigit22
+      parentName: CATRigRArmDigit21
+      position: {x: -5.1609077, y: 0, z: 0}
+      rotation: {x: -0.000019648573, y: 0.000104531624, z: 0.041081198, w: 0.9991559}
+      scale: {x: 1.0000212, y: 0.99997693, z: 1.0000018}
+    - name: CATRigRArmDigit23
+      parentName: CATRigRArmDigit22
+      position: {x: -2.8332567, y: 0.0000038146973, z: 0}
+      rotation: {x: 0.000026854972, y: -0.00011380726, z: 0.15868704, w: 0.987329}
+      scale: {x: 1.0000368, y: 0.9999617, z: 1.0000025}
+    - name: CATRigRArmDigit31
+      parentName: CATRigRArmPalm
+      position: {x: -10.990658, y: 0.32637215, z: -0.7722626}
+      rotation: {x: 0.0031002455, y: -0.019512417, z: 0.06220154, w: 0.99786806}
+      scale: {x: 1.0000212, y: 0.9999773, z: 1.0000005}
+    - name: CATRigRArmDigit32
+      parentName: CATRigRArmDigit31
+      position: {x: -5.52862, y: 0, z: -0.000015258789}
+      rotation: {x: 0.0000027902415, y: -0.0000011846419, z: 0.040724684, w: 0.99917036}
+      scale: {x: 1.0000094, y: 0.99998915, z: 1.0000008}
+    - name: CATRigRArmDigit33
+      parentName: CATRigRArmDigit32
+      position: {x: -3.5119095, y: 0, z: 0.000015258789}
+      rotation: {x: 0.000011047522, y: 0.0000007700626, z: 0.04389454, w: 0.9990362}
+      scale: {x: 1.0000437, y: 0.9999548, z: 1.000001}
+    - name: CATRigRArmDigit41
+      parentName: CATRigRArmPalm
+      position: {x: -10.718079, y: 0.484581, z: 1.8627625}
+      rotation: {x: 0.014338546, y: -0.0124070905, z: 0.056863483, w: 0.9982019}
+      scale: {x: 1.0000235, y: 0.9999741, z: 1.0000008}
+    - name: CATRigRArmDigit42
+      parentName: CATRigRArmDigit41
+      position: {x: -5.800039, y: -0.0000038146973, z: 0}
+      rotation: {x: -0.00004498939, y: -0.000004079192, z: 0.039380386, w: 0.99922436}
+      scale: {x: 1.0000242, y: 0.99997365, z: 1.000002}
+    - name: CATRigRArmDigit43
+      parentName: CATRigRArmDigit42
+      position: {x: -2.8443432, y: -0.0000019073486, z: 0.000015258789}
+      rotation: {x: 0.000021455313, y: -0.0000031196726, z: 0.043063503, w: 0.9990724}
+      scale: {x: 1.0000252, y: 0.99997395, z: 1.000002}
+    - name: CATRigRArmDigit51
+      parentName: CATRigRArmPalm
+      position: {x: -10.553856, y: -0.4205532, z: 4.035202}
+      rotation: {x: 0.0094342185, y: -0.0019739782, z: 0.05073112, w: 0.99866587}
+      scale: {x: 1.0000243, y: 0.9999734, z: 1.0000015}
+    - name: CATRigRArmDigit52
+      parentName: CATRigRArmDigit51
+      position: {x: -5.1906185, y: -0.0000038146973, z: 0}
+      rotation: {x: -0.012374856, y: -0.005851801, z: 0.0373928, w: 0.99920696}
+      scale: {x: 1.0000275, y: 0.99997073, z: 1.000001}
+    - name: CATRigRArmDigit53
+      parentName: CATRigRArmDigit52
+      position: {x: -1.842207, y: -0.0000009536743, z: 0}
+      rotation: {x: 0.00005100201, y: -0.000008061527, z: 0.12193094, w: 0.9925386}
+      scale: {x: 1.0000389, y: 0.99995893, z: 1.000002}
+    - name: Object003
+      parentName: CATRigHub001
+      position: {x: -29.892372, y: 12.07835, z: -0.00000023841858}
+      rotation: {x: 0.2899324, y: 0.63521516, z: 0.27944613, w: 0.65905297}
+      scale: {x: -2.2974298, y: -2.2974312, z: -2.2974305}
+    - name: Object004
+      parentName: CATRigHub001
+      position: {x: -29.892372, y: 12.07835, z: -0.00000023841858}
+      rotation: {x: 0.2899324, y: 0.63521516, z: 0.27944613, w: 0.65905297}
+      scale: {x: -2.2974298, y: -2.2974312, z: -2.2974305}
+    - name: Object002
+      parentName: CATRigHub001
+      position: {x: -29.892372, y: 12.07835, z: -0.00000023841858}
+      rotation: {x: 0.2899324, y: 0.63521516, z: 0.27944613, w: 0.65905297}
+      scale: {x: -2.2974298, y: -2.2974312, z: -2.2974305}
+    - name: CATRigLLeg1
+      parentName: CATRigHub001
+      position: {x: -2.4405441, y: -1.1242833, z: 11.199687}
+      rotation: {x: -0.07175335, y: 0.99422705, z: 0.0456935, w: 0.06539306}
+      scale: {x: 0.9999991, y: 1.0000015, z: 1}
+    - name: Object005
+      parentName: CATRigLLeg1
+      position: {x: 26.659386, y: 16.179802, z: 8.991212}
+      rotation: {x: -0.18255687, y: -0.6470102, z: 0.32199225, w: 0.6666122}
+      scale: {x: -2.2974327, y: -2.29742, z: -2.2974381}
+    - name: CATRigLLeg2
+      parentName: CATRigLLeg1
+      position: {x: -46.22062, y: 0.00020599365, z: 0.0001373291}
+      rotation: {x: -0.026182052, y: 0.010736777, z: 0.1473714, w: 0.9886763}
+      scale: {x: 1.0000037, y: 0.99999744, z: 0.99999917}
+    - name: CATRigLLegAnkle
+      parentName: CATRigLLeg2
+      position: {x: -46.375546, y: -0.0000038146973, z: 0}
+      rotation: {x: 0.014179101, y: 0.0066840313, z: -0.49326128, w: 0.86973995}
+      scale: {x: 1.0000036, y: 0.9999966, z: 0.99999976}
+    - name: CATRigLLegDigit11
+      parentName: CATRigLLegAnkle
+      position: {x: -19.474962, y: 0.0000019073486, z: 0.00000023841858}
+      rotation: {x: -0.047059774, y: 0.016779717, z: -0.33392364, w: 0.9412751}
+      scale: {x: 1.0000035, y: 0.99999714, z: 1.0000005}
+    - name: CATRigRLeg1
+      parentName: CATRigHub001
+      position: {x: -2.4405365, y: -1.1242833, z: -11.199687}
+      rotation: {x: -0.07176733, y: 0.9942225, z: -0.045698375, w: -0.06544304}
+      scale: {x: 1.000001, y: 0.9999986, z: 1.0000005}
+    - name: Pistol_mesh
+      parentName: CATRigRLeg1
+      position: {x: -23.623985, y: -2.2357893, z: 12.55735}
+      rotation: {x: -0.097022794, y: 0.73533136, z: 0.6707119, w: -0.0044713067}
+      scale: {x: 0.14370532, y: 0.14370573, z: 0.14370649}
+    - name: Object006
+      parentName: CATRigRLeg1
+      position: {x: 26.659584, y: 16.180779, z: -8.988281}
+      rotation: {x: -0.27853012, y: -0.7036243, z: 0.34567374, w: 0.55483645}
+      scale: {x: -2.2974405, y: -2.297429, z: -2.297422}
+    - name: CATRigRLeg2
+      parentName: CATRigRLeg1
+      position: {x: -46.22062, y: 0.00020599365, z: -0.0001373291}
+      rotation: {x: 0.02637163, y: -0.0106980605, z: 0.14725274, w: 0.9886894}
+      scale: {x: 0.99998873, y: 1.0000087, z: 1.000003}
+    - name: CATRigRLegAnkle
+      parentName: CATRigRLeg2
+      position: {x: -46.37555, y: -0.0000009536743, z: -0.0000038146973}
+      rotation: {x: -0.014452362, y: -0.0070418147, z: -0.4929799, w: 0.8698922}
+      scale: {x: 0.99998677, y: 1.0000137, z: 1.0000005}
+    - name: CATRigRLegDigit11
+      parentName: CATRigRLegAnkle
+      position: {x: -19.474957, y: 0.0000007748604, z: -0.0000076293945}
+      rotation: {x: 0.046976354, y: -0.0165615, z: -0.3341021, w: 0.9412198}
+      scale: {x: 0.9999857, y: 1.0000144, z: 1.0000006}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 1
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 0
+  importBlendShapeDeformPercent: 0
+  remapMaterialsIfMaterialImportModeIsNone: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
